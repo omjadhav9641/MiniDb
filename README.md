@@ -159,9 +159,9 @@ Run `.bench 100000` inside `minidb` and fill in your own results:
 
 | Operation | Throughput |
 |---|---|
-| Insert (with disk append) | `___` ops/s |
-| Point lookup by `id` (B+ tree) | `___` ops/s |
-| Lookup by `name` (full scan) | `___` ops/s |
+| Insert (with disk append) | `11624` ops/s |
+| Point lookup by `id` (B+ tree) | `568678` ops/s |
+| Lookup by `name` (full scan) | `772` ops/s |
 
 *Measured on: `YOUR CPU`, `YOUR RAM`, `YOUR OS`, GCC `YOUR VERSION`, `-O2`.*
 
