@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🗄️ minidb
+# 🗄️ MiniDb
 
 **A small SQL database engine in C++17, built from scratch.**
 B+ tree indexing · SQL parser · query planner · disk persistence
